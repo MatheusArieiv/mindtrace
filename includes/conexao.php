@@ -19,6 +19,8 @@ function conectar(): PDO
 
     try {
         $pdo = new PDO($dsn, $config['usuario'], $config['senha'], $opcoes);
+                date_default_timezone_set('America/Sao_Paulo');
+        $pdo->exec("SET time_zone = '-03:00'");
     } catch (PDOException $e) {
         error_log('Erro de conexão: ' . $e->getMessage());
         http_response_code(500);
