@@ -3,7 +3,7 @@
 Site interativo e recreativo que descobre a afinidade da pessoa com **8 áreas da tecnologia** a partir de 15 situações do dia a dia, sem perguntas diretas como "você gosta de programar?".
 
 > Projeto final de Desenvolvimento Web e Banco de Dados, curso de Análise e Desenvolvimento de Sistemas.
-> Professor: Me. Magalhães Filho. Autor: [seu nome].
+> Professor: Me. Magalhães Filho. Autor: Matheus Vieira.
 
 **Link público:** [endereço da hospedagem, quando houver]
 
@@ -177,11 +177,3 @@ Arquivos em `database/`:
 - [x] Back-end em PHP
 - [x] Código-fonte e dump `.sql` neste repositório
 - [ ] Link público: [preencher quando a hospedagem estiver no ar]
-
-## Créditos
-
-**Imagens:** veja `img/CREDITOS.md`.
-
-**Áudio:**
-- Música de fundo: [nome, autor, fonte e licença]
-- Efeitos sonoros: [nome, autor, fonte e licença]
